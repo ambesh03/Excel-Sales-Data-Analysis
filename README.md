@@ -41,10 +41,14 @@ Excel-Sales-Data-Analysis/
 ![Sales Dashboard](Screenshots/dashboard.png)
 
 ### City-wise Sales Analysis
-![City Analysis](Screenshots/city_analysis.png)
+![City Analysis](Screenshots/city-wise_analysis.png)
 
 ### Product-wise Sales Analysis
-![Product Analysis](Screenshots/product_analysis.png)
+![Product Analysis](Screenshots/product-wise_analysis.png)
+
+### Main Dashboard
+![Raw Data](Screenshots/raw_data.png)
+
 
 ## 📈 Key Dashboard Features
 - Total Sales
