@@ -29,9 +29,11 @@ Excel-Sales-Data-Analysis/
 │
 ├── Screenshots/
 │   ├── dashboard.png
-│   ├── city_analysis.png
-│   └── product_analysis.png
-│
+│   ├── city-wise_analysis.png
+│   ├── product-wise_analysis.png
+│   ├── raw_data.png
+│   ├── data.png
+│   └── insights.png
 └── README.md
 ```
 
@@ -46,8 +48,14 @@ Excel-Sales-Data-Analysis/
 ### Product-wise Sales Analysis
 ![Product Analysis](Screenshots/product-wise_analysis.png)
 
-### Main Dashboard
+### Raw Data
 ![Raw Data](Screenshots/raw_data.png)
+
+### Processed Data
+![Processed Data](Screenshots/data.png)
+
+### Insights
+![Insights](Screenshots/insights.png)
 
 
 ## 📈 Key Dashboard Features
